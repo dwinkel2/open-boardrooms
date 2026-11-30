@@ -14,6 +14,8 @@ Five advisors tear down your own case for continuing a venture and hand back a c
 
 ## What comes back
 
+See [example-run.md](example-run.md) for a full, unedited run from the setup sheet on an invented student venture at week 14: the vote opened at kill 2, pivot 2, double down 1 and closed at pivot 3, kill 2, with three stop rules that end the venture without another vote.
+
 The rebuilt artifact, a change log that names which advisor drove each change, and a board report with the verdict tally and the sharpest fights. The board runs in rounds: teardown, fight, final call, with an exit condition and a safety valve so it never loops.
 
 ## Notes
