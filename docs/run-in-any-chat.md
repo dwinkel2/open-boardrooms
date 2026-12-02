@@ -4,7 +4,7 @@ No install, nothing technical. The board is a prompt. You paste it into a chat a
 
 ## Step 1: open your tool
 
-Lead with Claude. It handles long, multi-round deliberation best. ChatGPT and Gemini run the same prompt. The free tier of any of them handles one run.
+Lead with Claude. It handles long, multi-round deliberation best. ChatGPT and Gemini run the same prompt. A free account can run a board, though a full run is long and may hit the usage limit partway. If it does, use the board's `setup-sheet-light.md`, or see [If you hit a usage limit](../README.md#if-you-hit-a-usage-limit).
 
 1. Go to claude.ai (or chatgpt.com, or gemini.google.com) and open a new, empty chat. A fresh chat, not one you have been using for something else.
 2. Keep the board's `setup-sheet.md` open in another tab. You will paste from it.
