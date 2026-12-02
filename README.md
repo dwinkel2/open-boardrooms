@@ -15,6 +15,21 @@ These were built for college teachers and their students and have been running i
 
 That is the whole thing. If you teach, hand the setup sheet to your students as-is. The first section of every sheet is a course-context block you can fill in once so the board enforces what you teach instead of debating it.
 
+## If you hit a usage limit
+
+A full board is a long conversation. The Student Boardroom example in this repo is about 10,000 words across seven replies, and a free chat account can run out before the board finishes.
+
+Four ways around it:
+
+1. Run the light sheet. The Student Boardroom has a `setup-sheet-light.md` next to the full sheet: four students instead of seven, one pass, two replies. On the same lesson plan it came back at about 1,700 words. The other boards do not have one yet.
+2. One run per team. Three or four students, one account, one person driving. Everyone else reads the output and argues with it.
+3. Split it across two sittings. Stop after Round 1, come back once your limit resets, and type "continue" in the same chat.
+4. Use your school's tool. If your campus gives you Copilot or Gemini, that account may have more room than a personal free one.
+
+If a round stops in the middle of a sentence, type "continue." It picks up where it stopped.
+
+The full board is still the one to run when the plan matters. The light sheet skips the second pass that re-tests the rebuild.
+
 ## The boards
 
 | Board | What it does | Command |
