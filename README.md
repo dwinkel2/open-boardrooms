@@ -21,14 +21,14 @@ A full board is a long conversation. The Student Boardroom example in this repo 
 
 Four ways around it:
 
-1. Run the light sheet. The Student Boardroom has a `setup-sheet-light.md` next to the full sheet: four students instead of seven, one pass, two replies. On the same lesson plan it came back at about 1,700 words. The other boards do not have one yet.
+1. Run the light sheet. Every board has a `setup-sheet-light.md` next to the full sheet: three or four seats instead of the full room, one pass, two replies. In testing, the fourteen light sheets came back at 1,200 to 1,700 words each.
 2. One run per team. Three or four students, one account, one person driving. Everyone else reads the output and argues with it.
 3. Split it across two sittings. Stop after Round 1, come back once your limit resets, and type "continue" in the same chat.
 4. Use your school's tool. If your campus gives you Copilot or Gemini, that account may have more room than a personal free one.
 
 If a round stops in the middle of a sentence, type "continue." It picks up where it stopped.
 
-The full board is still the one to run when the plan matters. The light sheet skips the second pass that re-tests the rebuild.
+The full board is still the one to run when the work matters. The light sheet skips the fight between advisors and the second pass that re-tests the rebuild.
 
 ## The boards
 
