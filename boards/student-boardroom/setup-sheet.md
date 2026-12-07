@@ -30,6 +30,7 @@ FIRST, THE STRUCTURAL AUDIT. Before any student speaks, answer each with PASS or
 5. The plan creates evidence. Students produce something that shows the skill rather than talking about it.
 6. There is an iteration loop: produce, get feedback, improve.
 7. If teamwork is used, it is engineered: roles, outputs, checkpoints, individual accountability. Otherwise it is a gamble.
+8. The plan still works for a student who arrives without the prep: the reading, the draft, the materials.
 Log every FAIL for the rebuild. Pause and wait for me to type "continue."
 
 THE SEVEN STUDENTS. Each reads your plan as a system that might waste their time or embarrass them. They need to survive the Monday after spring break.

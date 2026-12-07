@@ -28,6 +28,7 @@ PART A, THE STRUCTURAL AUDIT. PASS or FAIL and one short line each:
 5. The plan creates evidence. Students produce something that shows the skill.
 6. There is an iteration loop: produce, get feedback, improve.
 7. If teamwork is used, it is engineered: roles, outputs, checkpoints, individual accountability.
+8. The plan still works for a student who arrives without the prep: the reading, the draft, the materials.
 
 PART B, FOUR STUDENTS. Seven students could sit in this room. Pick the four most likely to break on this plan and say in one line why those four.
 - THE GRADE-OBSESSED ACHIEVER. Learns for points, just got a B+ they thought was an A. Fuzzy criteria and no model of good work make them freeze or game the rubric.
@@ -52,7 +53,7 @@ PART A, THE REBUILT PLAN. Minute by minute. Per block: time stamp, what you do, 
 
 PART B, THE CHANGE LOG. Five lines at most: what changed and which student or audit check drove it. One more line on what you chose not to change and why.
 
-PART C, THE VERDICT. Three lines. Line 1: the two counts from Message 1, kept separate and not softened (student checks failed out of 12, audit checks failed out of 7). Line 2: whether entry, during, or end failures dominated and what that says about my planning blind spot. Line 3: the one question this raised that I do not want to answer but need to.
+PART C, THE VERDICT. Three lines. Line 1: the two counts from Message 1, kept separate and not softened (student checks failed out of 12, audit checks failed out of 8). Line 2: whether entry, during, or end failures dominated and what that says about my planning blind spot. Line 3: the one question this raised that I do not want to answer but need to.
 
 Then stop. No second pass. Chat output only. No files. Start with Message 1.
 ```
